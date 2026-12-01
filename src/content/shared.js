@@ -12,10 +12,6 @@ import allergyToday from '../assets/images/allergy_today.webp'
 import allergyTodaySmall from '../assets/images/allergy_today-360.webp'
 import allergyTrend from '../assets/images/allergy_trend.webp'
 import allergyTrendSmall from '../assets/images/allergy_trend-360.webp'
-import gresHero from '../assets/images/gres_hero.webp'
-import gresHeroSmall from '../assets/images/gres_hero-720.webp'
-import gresConfigurator from '../assets/images/gres_configurator.webp'
-import gresConfiguratorSmall from '../assets/images/gres_configurator-720.webp'
 import sincroNexus from '../assets/images/sincro_nexus.webp'
 import sincroNexusSmall from '../assets/images/sincro_nexus-360.webp'
 import sincroScenario from '../assets/images/sincro_scenario.webp'
@@ -79,20 +75,6 @@ const projectData = [
     screenshots: [
       phoneShot(allergyToday, allergyTodaySmall, { en: 'Today', it: 'Oggi' }, 540, 1199),
       phoneShot(allergyTrend, allergyTrendSmall, { en: 'Trend', it: 'Andamento' }, 540, 1199),
-    ],
-  },
-  {
-    id: 'caputo-gres-design',
-    name: 'Caputo Gres Design',
-    stack: 'Vite · GSAP · CSS 3D',
-    layout: 'web',
-    links: [
-      { kind: 'live', href: 'https://caputogresdesign.pages.dev/' },
-      { kind: 'repository', href: 'https://github.com/lorenzocaputodev/caputogresdesign' },
-    ],
-    screenshots: [
-      webShot(gresHero, gresHeroSmall, { en: 'Opening', it: 'Apertura' }),
-      webShot(gresConfigurator, gresConfiguratorSmall, { en: 'Sink configurator', it: 'Componi il tuo lavandino' }),
     ],
   },
   {

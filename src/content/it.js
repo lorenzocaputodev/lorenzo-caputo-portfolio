@@ -38,7 +38,7 @@ export const it = {
     headlineLead: 'Sviluppo software con',
     headlineAccent: 'cura',
     headlineTrail: 'e metodo, un passo alla volta',
-    intro: "Sono Lorenzo, junior full stack developer in formazione all'ITS Academy Apulia Digital Maker. Costruisco progetti reali e li porto fino alla pubblicazione: app Android, siti e un gioco web, già online o in uso.",
+    intro: "Sono Lorenzo, junior full stack developer in formazione all'ITS Academy Apulia Digital Maker. Costruisco progetti reali e li porto fino alla pubblicazione: app Android, un gioco web e strumenti per Windows, già online o in uso.",
     introNote: 'Lavoro su frontend, backend Java e hardware: mi piace capire come funziona un progetto per intero.',
     ctaProject: 'Guarda i progetti',
     ctaCv: 'Scarica CV',
@@ -127,7 +127,7 @@ export const it = {
   project: {
     eyebrow: 'Progetti',
     title: 'Cosa ho realizzato',
-    summary: 'App Android, siti e un gioco web, ognuno portato fino alla pubblicazione.',
+    summary: 'App Android, un gioco web e strumenti per Windows, ognuno portato fino alla pubblicazione.',
     carouselLabel: 'carosello',
     slideLabel: 'progetto',
     previousLabel: 'Progetto precedente',
@@ -154,16 +154,6 @@ export const it = {
           { title: 'Diario dei sintomi', text: "Dieci secondi al giorno, con i farmaci più usati, il sonno e le ore all'aperto." },
           { title: 'Avvisi e widget', text: "I pollini di oggi, l'allerta per domani e un widget per la Home." },
           { title: "Report per l'allergologo", text: 'PDF, diario in CSV, backup e ripristino. Senza account e senza pubblicità.' },
-        ],
-      },
-      'caputo-gres-design': {
-        status: 'Online su Cloudflare Pages',
-        summary: 'Sito vetrina di un laboratorio di lavandini su misura in gres porcellanato a Ugento, nel Salento, con un lavandino 3D da comporre.',
-        highlights: [
-          { title: 'Animazione allo scroll', text: 'Una lastra di gres si taglia, si piega e diventa un lavandino mentre scorri.' },
-          { title: 'Configuratore 3D', text: 'Forma, superficie, scarico e rubinetto su un lavandino da girare, in solo CSS 3D.' },
-          { title: 'Contatto su WhatsApp', text: "Ogni idea diventa un messaggio già pronto, modificabile prima dell'invio." },
-          { title: 'Accessibile', text: "Navigabile da tastiera e rispettoso dell'impostazione «Riduci movimento»." },
         ],
       },
       sincro: {

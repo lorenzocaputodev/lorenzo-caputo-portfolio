@@ -38,7 +38,7 @@ export const en = {
     headlineLead: 'I build software with',
     headlineAccent: 'care',
     headlineTrail: 'and method, one step at a time',
-    intro: "I'm Lorenzo, a junior full stack developer in training at ITS Academy Apulia Digital Maker. I build real projects and take them all the way to release: Android apps, websites and a web game, already live or in use.",
+    intro: "I'm Lorenzo, a junior full stack developer in training at ITS Academy Apulia Digital Maker. I build real projects and take them all the way to release: Android apps, a web game and Windows tools, already live or in use.",
     introNote: 'I work across frontend, Java backend and hardware: I like understanding how a project works end to end.',
     ctaProject: 'See the projects',
     ctaCv: 'Download CV',
@@ -127,7 +127,7 @@ export const en = {
   project: {
     eyebrow: 'Projects',
     title: "What I've built",
-    summary: 'Android apps, websites and a web game, each one taken all the way to release.',
+    summary: 'Android apps, a web game and Windows tools, each one taken all the way to release.',
     carouselLabel: 'carousel',
     slideLabel: 'project',
     previousLabel: 'Previous project',
@@ -154,16 +154,6 @@ export const en = {
           { title: 'Symptom diary', text: 'Ten seconds a day, with common medicines, sleep and time spent outdoors.' },
           { title: 'Alerts and widget', text: "Today's pollen, an alert for tomorrow and a widget for the home screen." },
           { title: 'Report for the allergist', text: 'PDF report, CSV diary, backup and restore. No account and no ads.' },
-        ],
-      },
-      'caputo-gres-design': {
-        status: 'Live on Cloudflare Pages',
-        summary: 'Showcase website for a workshop making custom porcelain stoneware sinks in Ugento, Salento, with a 3D sink you can configure.',
-        highlights: [
-          { title: 'Scroll animation', text: 'A stoneware slab is cut, folds and turns into a sink as you scroll.' },
-          { title: '3D configurator', text: 'Shape, surface, drain and tap on a sink you can rotate, in pure CSS 3D.' },
-          { title: 'WhatsApp contact', text: 'Every idea becomes a ready-made message, editable before sending.' },
-          { title: 'Accessible', text: 'Works from the keyboard and follows the Reduce motion setting.' },
         ],
       },
       sincro: {
