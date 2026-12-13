@@ -158,12 +158,12 @@ export const it = {
       },
       'ionio-o-adriatico': {
         status: 'Online · in italiano e in inglese',
-        summary: "Web app per il Salento: per i prossimi giorni e per quello che vuoi fare, dal bagno al kite, dice se andare sull'Ionio o sull'Adriatico. Mette insieme vento, onde, cielo, pioggia e temperatura di aria e acqua, spiega il motivo in una riga e indica i posti giusti vicino a te: spiagge, punti da cui guardare onde e tramonto, porti delle gite in barca.",
+        summary: "Web app per il Salento: per i prossimi giorni e per quello che vuoi fare, dal bagno al kite, dice se andare sull'Ionio o sull'Adriatico, spiega il motivo in una riga e indica i posti giusti vicino a te.",
         highlights: [
-          { title: 'Regole con le fonti', text: 'Ogni soglia viene da una scala pubblicata (Douglas, Beaufort) e la pagina «Come decidiamo» le spiega.' },
-          { title: 'Previsioni controllate', text: "Dati Open-Meteo corretti con le boe ISPRA, e l'app dice quante volte previsioni simili si sono avverate." },
-          { title: 'Posti vicino a te', text: 'I migliori per tempo in auto dalla tua partenza, per il bagno anche sabbia o scogli; la posizione non lascia mai il telefono.' },
-          { title: "Come un'app", text: 'Si installa sul telefono, funziona senza rete e ha una card da condividere nelle storie.' },
+          { title: 'Regole con le fonti', text: 'Vento, onde, cielo e temperature valutati con scale pubblicate, spiegate nella pagina «Come decidiamo».' },
+          { title: 'Previsioni controllate', text: "Open-Meteo corretto con le boe ISPRA; l'app dice quanto spesso ci ha preso." },
+          { title: 'Posti vicino a te', text: 'Spiagge, punti panoramici e porti, per tempo in auto; la posizione resta sul telefono.' },
+          { title: "Come un'app", text: 'Si installa, funziona senza rete e ha una card da condividere nelle storie.' },
         ],
       },
       sincro: {

@@ -158,12 +158,12 @@ export const en = {
       },
       'ionio-o-adriatico': {
         status: 'Live · in Italian and English',
-        summary: 'A web app for Salento: for the coming days and for what you want to do, from swimming to kitesurfing, it tells you whether to go to the Ionian or the Adriatic. It weighs wind, waves, sky, rain and air and water temperature, explains why in one line and points you to the right places nearby: beaches, spots to watch the waves or the sunset, harbours for boat trips.',
+        summary: 'A web app for Salento: for the coming days and for what you want to do, from swimming to kitesurfing, it tells you whether to go to the Ionian or the Adriatic, explains why in one line and points you to the right places nearby.',
         highlights: [
-          { title: 'Rules with sources', text: 'Every threshold comes from a published scale (Douglas, Beaufort), and the "How we decide" page explains them.' },
-          { title: 'Checked forecasts', text: 'Open-Meteo data corrected with ISPRA buoys, and the app shows how often similar forecasts came true.' },
-          { title: 'Places near you', text: 'The best ones by driving time from where you start, and for swimming also sand or rocks; your location never leaves the phone.' },
-          { title: 'Like an app', text: 'It installs on the phone, works offline and has a card to share in your stories.' },
+          { title: 'Rules with sources', text: 'Wind, waves, sky and temperatures judged on published scales, explained on the "How we decide" page.' },
+          { title: 'Checked forecasts', text: 'Open-Meteo corrected with ISPRA buoys; the app shows how often it got it right.' },
+          { title: 'Places near you', text: 'Beaches, viewpoints and harbours, by driving time; your location stays on the phone.' },
+          { title: 'Like an app', text: 'Installs on the phone, works offline and has a card to share in your stories.' },
         ],
       },
       sincro: {
