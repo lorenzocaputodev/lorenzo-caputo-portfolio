@@ -33,10 +33,11 @@ test.describe('portfolio', () => {
     await page.goto('./')
 
     const slides = page.locator('.project-slide')
-    await expect(slides).toHaveCount(4)
+    await expect(slides).toHaveCount(5)
     await expect(slides.locator('.project-slide__title')).toHaveText([
       'My Tracking App',
       'Allergy Radar',
+      'Ionio o Adriatico?',
       'Sincro',
       'Mhèna meh!',
     ])

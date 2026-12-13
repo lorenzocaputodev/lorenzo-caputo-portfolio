@@ -37,6 +37,7 @@ Al centro ci sono i miei progetti pubblicati, mostrati in un carosello nella ste
 
 - **[My Tracking App](https://github.com/lorenzocaputodev/my_tracking_app)**: app Android in Flutter per tenere traccia di abitudini e consumi quotidiani, con statistiche, obiettivi, widget e dati salvati sul telefono, in italiano e in inglese
 - **[Allergy Radar](https://github.com/lorenzocaputodev/allergy_radar)**: app Android in Flutter con i pollini della tua zona in tutta Italia, diario dei sintomi e avvisi, con dati Open-Meteo e ISPRA POLLnet
+- **[Ionio o Adriatico?](https://ionioadriatico.pages.dev/)** ([repository](https://github.com/lorenzocaputodev/ionio-o-adriatico)): web app per il Salento che sceglie tra Ionio e Adriatico per l'attività che vuoi fare, in base a vento, onde e cielo, e indica i posti giusti
 - **Sincro** (repository privato): app Android per coppie in Flutter e Supabase, un gioco quotidiano a due con note cifrate
 - **Mhèna meh!** (repository privato): gioco web a capitoli per il mio gruppo di amici, con classifica e salvataggi online su Cloudflare
 - **Strumenti per Windows**: [Windows VM Advisor](https://github.com/lorenzocaputodev/Windows-VM-Advisor), [Windows Log Toolkit](https://github.com/lorenzocaputodev/windows-log-toolkit), [Remove VC++ Redist](https://github.com/lorenzocaputodev/remove-vcredist), [Java Uninstaller](https://github.com/lorenzocaputodev/java-uninstaller), [Fix Lightshot Fn](https://github.com/lorenzocaputodev/fix-lightshot-fn)
@@ -157,6 +158,7 @@ At its center are my published projects, shown in a carousel within the same sec
 
 - **[My Tracking App](https://github.com/lorenzocaputodev/my_tracking_app)**: an Android app built with Flutter to track daily habits and consumption, with statistics, goals, widgets and data stored on the phone, in English and Italian
 - **[Allergy Radar](https://github.com/lorenzocaputodev/allergy_radar)**: an Android app built with Flutter with local pollen levels across Italy, a symptom diary and alerts, based on Open-Meteo and ISPRA POLLnet data
+- **[Ionio o Adriatico?](https://ionioadriatico.pages.dev/)** ([repository](https://github.com/lorenzocaputodev/ionio-o-adriatico)): a web app for Salento that picks the Ionian or the Adriatic for what you want to do, based on wind, waves and sky, and points you to the right places
 - **Sincro** (private repository): an Android app for couples built with Flutter and Supabase, a daily game for two with encrypted notes
 - **Mhèna meh!** (private repository): a chapter-based web game for my group of friends, with an online leaderboard and saves on Cloudflare
 - **Windows tools**: [Windows VM Advisor](https://github.com/lorenzocaputodev/Windows-VM-Advisor), [Windows Log Toolkit](https://github.com/lorenzocaputodev/windows-log-toolkit), [Remove VC++ Redist](https://github.com/lorenzocaputodev/remove-vcredist), [Java Uninstaller](https://github.com/lorenzocaputodev/java-uninstaller), [Fix Lightshot Fn](https://github.com/lorenzocaputodev/fix-lightshot-fn)

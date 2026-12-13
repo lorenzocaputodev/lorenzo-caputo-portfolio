@@ -12,6 +12,10 @@ import allergyToday from '../assets/images/allergy_today.webp'
 import allergyTodaySmall from '../assets/images/allergy_today-360.webp'
 import allergyTrend from '../assets/images/allergy_trend.webp'
 import allergyTrendSmall from '../assets/images/allergy_trend-360.webp'
+import ionioVerdetto from '../assets/images/ionio_verdetto.webp'
+import ionioVerdettoSmall from '../assets/images/ionio_verdetto-360.webp'
+import ionioSpiagge from '../assets/images/ionio_spiagge.webp'
+import ionioSpiaggeSmall from '../assets/images/ionio_spiagge-360.webp'
 import sincroNexus from '../assets/images/sincro_nexus.webp'
 import sincroNexusSmall from '../assets/images/sincro_nexus-360.webp'
 import sincroScenario from '../assets/images/sincro_scenario.webp'
@@ -75,6 +79,20 @@ const projectData = [
     screenshots: [
       phoneShot(allergyToday, allergyTodaySmall, { en: 'Today', it: 'Oggi' }, 540, 1199),
       phoneShot(allergyTrend, allergyTrendSmall, { en: 'Trend', it: 'Andamento' }, 540, 1199),
+    ],
+  },
+  {
+    id: 'ionio-o-adriatico',
+    name: 'Ionio o Adriatico?',
+    stack: 'TypeScript · PWA · Cloudflare',
+    layout: 'phone',
+    links: [
+      { kind: 'live', href: 'https://ionioadriatico.pages.dev/' },
+      { kind: 'repository', href: 'https://github.com/lorenzocaputodev/ionio-o-adriatico' },
+    ],
+    screenshots: [
+      phoneShot(ionioVerdetto, ionioVerdettoSmall, { en: 'Verdict of the day', it: 'Verdetto del giorno' }, 600, 1298),
+      phoneShot(ionioSpiagge, ionioSpiaggeSmall, { en: 'Hour by hour and places', it: 'Ora per ora e posti consigliati' }, 600, 1298),
     ],
   },
   {
