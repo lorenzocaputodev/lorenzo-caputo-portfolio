@@ -10,11 +10,11 @@ import {
 
 export const it = {
   meta: {
-    title: 'Lorenzo Caputo — Portfolio',
+    title: 'Lorenzo Caputo - Portfolio',
     description: "Portfolio di Lorenzo Caputo, junior full stack developer in formazione all'ITS Academy Apulia Digital Maker: progetti, percorso e competenze.",
-    ogTitle: 'Lorenzo Caputo — Portfolio',
+    ogTitle: 'Lorenzo Caputo - Portfolio',
     ogDescription: 'Junior full stack developer in formazione: percorso, competenze e progetti come Allergy Radar, Ionio o Adriatico e Sincro.',
-    twitterTitle: 'Lorenzo Caputo — Portfolio',
+    twitterTitle: 'Lorenzo Caputo - Portfolio',
     twitterDescription: 'Junior full stack developer in formazione: percorso, competenze e progetti come Allergy Radar, Ionio o Adriatico e Sincro.',
     ogLocale: 'it_IT',
     image: '/social-preview-it.jpg',
@@ -84,7 +84,7 @@ export const it = {
       {
         period: '2022',
         title: 'Diploma scientifico-linguistico',
-        place: 'I.I.S.S. "G.C. Vanini" – Casarano',
+        place: 'I.I.S.S. "G.C. Vanini" - Casarano',
         text: 'Logica, matematica, fisica e lingue straniere; certificazione Cambridge English B2 First.',
       },
     ],

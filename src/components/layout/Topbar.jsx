@@ -21,7 +21,7 @@ function TopbarComponent({
     <header className="topbar">
       <div className="container topbar__stack" ref={mobileNavRef}>
         <div className="topbar__inner">
-          <a className="brand" href="#hero" aria-label={`LC – ${ui.backToTopAria}`}>
+          <a className="brand" href="#hero" aria-label={`LC - ${ui.backToTopAria}`}>
             <span className="brand__mark">LC</span>
           </a>
 
