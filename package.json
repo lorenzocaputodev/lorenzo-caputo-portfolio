@@ -36,5 +36,8 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "globals": "^17.15.1",
     "vite": "^8.4.5"
+  },
+  "overrides": {
+    "css-select": "^7.0.0"
   }
 }
